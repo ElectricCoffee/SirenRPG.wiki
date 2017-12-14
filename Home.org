@@ -1,0 +1,6 @@
+* Welcome to the SirenRPG wiki!
+The wiki will serve as a hub for the 
+- [[FAQ]] which goes a bit more in depth with some aspects of the game.
+- [[Other Projects]] that relate to the Siren RPG.
+- [[Build Guide]] for those not familiar with LaTeX.
+- [[Contribution Guide]] for those who want to contribute to the game, but don't know how.
