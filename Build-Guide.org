@@ -1,0 +1,2 @@
+* Build Guide
+The build guide will show you how to make your own PDF from the source-code if you don't already know how.
