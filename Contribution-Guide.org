@@ -1,4 +1,3 @@
-* Contribution Guide
 The contribution guide is for those who want to contribute to the Siren RPG project, but have no idea where to start.
 
 This guide is here to help!
