@@ -3,4 +3,7 @@ This page will list several other projects that relate to the Siren RPG.
 This includes things like: translations, setting books, premade campaigns, etc.
 
 ** Translations
-- [[https://github.com/mdtrooper/SirenRPG][Español]] -- (In progress)
+- [[https://github.com/mdtrooper/SirenRPG][Español]] -- by Miguel de Dios Matias (In progress)
+
+** Settings
+- [[https://github.com/mortenm12/Siren---Setting-book---Medieval][Medieval]] -- By Morten Rasmussen
