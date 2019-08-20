@@ -7,3 +7,4 @@ This includes things like: translations, setting books, premade campaigns, etc.
 
 ** Settings
 - [[https://github.com/mortenm12/Siren---Setting-book---Medieval][Medieval]] -- By Morten Rasmussen
+- [[https://github.com/ElectricCoffee/Curse-of-Transience][Curse of Transience]] -- By Niko Lepka
