@@ -22,3 +22,6 @@ Here are some of the most frequently asked questions about the game.
   - Siren is a love letter from me to the other RPGs I've played over the years.
   - I've borrowed left, right, and centre, using all the ideas and systems that I've felt worked really well, and tried to string them together best I could.
   - I'm simply a dwarf standing on the shoulders of giants.
+- *Why only d6 dice, why not any of the other options?*
+  - Simply because it makes things easier for all parties.
+  - Most people have at least a basic set of d6s among their games somewhere, and if not buying a set of yatzy isn't all that expensive, and will usually provide more than an adequate amount of dice to share, whereas buying a set of polyhedral dice can get real expensive real fast.
